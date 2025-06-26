@@ -351,45 +351,82 @@ class JarvisGUI:
         self.animate_visualization()
     
     def animate_visualization(self):
-        """Animate voice visualization"""
+        """Animate Iron Man-style voice visualization"""
         if not self.animation_running:
             return
         
-        # Update pulse value
+        # Update pulse value and arc angle
         self.pulse_value += 0.1
+        self.arc_angle += 2
         
-        # Animate elements
-        for i, element in enumerate(self.viz_elements):
-            # Calculate animation offset
-            offset = math.sin(self.pulse_value + i * 0.5) * 10
+        center_x, center_y = 300, 200
+        
+        # Animate orbital elements
+        for element_data in self.orbital_elements:
+            element = element_data['element']
+            ring = element_data['ring']
+            index = element_data['index']
             
-            # Update element position
-            center_x, center_y = 200, 100
-            angle = (i * 45) * math.pi / 180
-            x = center_x + (60 + offset) * math.cos(angle)
-            y = center_y + (60 + offset) * math.sin(angle)
+            # Calculate ring-specific animations
+            if ring == 1:  # Inner ring
+                radius = 80 + math.sin(self.pulse_value + index * 0.5) * 10
+                angle = (index * 45 + self.arc_angle * 0.5) * math.pi / 180
+                color = self.colors['success'] if self.listening_animation else self.colors['primary']
+                size = 4
+            elif ring == 2:  # Middle ring
+                radius = 120 + math.sin(self.pulse_value * 1.5 + index * 0.3) * 8
+                angle = (index * 30 - self.arc_angle * 0.8) * math.pi / 180
+                color = self.colors['warning'] if self.listening_animation else self.colors['accent']
+                size = 3
+            else:  # Outer ring
+                radius = 160 + math.sin(self.pulse_value * 2 + index * 0.2) * 6
+                angle = (index * 22.5 + self.arc_angle * 1.2) * math.pi / 180
+                color = self.colors['primary'] if self.listening_animation else self.colors['warning']
+                size = 2
             
-            # Update element
-            self.viz_canvas.coords(element, x-5, y-5, x+5, y+5)
+            # Update position
+            x = center_x + radius * math.cos(angle)
+            y = center_y + radius * math.sin(angle)
             
-            # Update color based on listening status
-            if self.listening_animation:
-                color = self.colors['success'] if i % 2 == 0 else self.colors['primary']
-            else:
-                color = self.colors['primary']
-            
+            self.viz_canvas.coords(element, x-size, y-size, x+size, y+size)
             self.viz_canvas.itemconfig(element, fill=color)
         
-        # Animate center circle
-        center_scale = 1 + math.sin(self.pulse_value * 2) * 0.2
-        size = 20 * center_scale
-        center_x, center_y = 200, 100
+        # Animate center arc reactor
+        center_scale = 1 + math.sin(self.pulse_value * 3) * 0.15
+        core_scale = 1 + math.sin(self.pulse_value * 4) * 0.2
+        
+        # Update center circle
+        size = 30 * center_scale
         self.viz_canvas.coords(self.center_circle,
                              center_x - size, center_y - size,
                              center_x + size, center_y + size)
         
+        # Update inner core
+        core_size = 15 * core_scale
+        self.viz_canvas.coords(self.inner_core,
+                             center_x - core_size, center_y - core_size,
+                             center_x + core_size, center_y + core_size)
+        
+        # Animate arc lines
+        for i, line in enumerate(self.arc_lines):
+            angle = (i * 90 + self.arc_angle * 2) * math.pi / 180
+            x1 = center_x + 20 * math.cos(angle)
+            y1 = center_y + 20 * math.sin(angle)
+            x2 = center_x + 25 * math.cos(angle)
+            y2 = center_y + 25 * math.sin(angle)
+            
+            self.viz_canvas.coords(line, x1, y1, x2, y2)
+            
+            # Change color based on listening status
+            color = self.colors['success'] if self.listening_animation else self.colors['primary']
+            self.viz_canvas.itemconfig(line, fill=color)
+        
+        # Reset arc angle to prevent overflow
+        if self.arc_angle > 360:
+            self.arc_angle = 0
+        
         # Schedule next animation frame
-        self.root.after(50, self.animate_visualization)
+        self.root.after(30, self.animate_visualization)
     
     def update_time(self):
         """Update time display"""
