@@ -14,35 +14,24 @@ import queue
 
 class VoiceProcessor:
     def __init__(self):
-        self.audio_available = False
+        # Initialize speech recognition
+        self.recognizer = sr.Recognizer()
+        self.microphone = sr.Microphone()
         
-        try:
-            # Initialize speech recognition
-            self.recognizer = sr.Recognizer()
-            self.microphone = sr.Microphone()
-            
-            # Initialize text-to-speech
-            self.tts_engine = pyttsx3.init()
-            self.setup_tts()
-            
-            # Wake words in both languages
-            self.wake_words = {
-                'en': ['jarvis', 'hey jarvis', 'hello jarvis'],
-                'hi': ['जार्विस', 'हे जार्विस', 'हैलो जार्विस']
-            }
-            
-            # Adjust for ambient noise
-            self.calibrate_microphone()
-            self.audio_available = True
-            print("Voice processor initialized with audio support")
-            
-        except Exception as e:
-            print(f"Audio system not available: {e}")
-            print("Voice processor initialized in text-only mode")
-            self.audio_available = False
-            self.tts_engine = None
-            self.recognizer = None
-            self.microphone = None
+        # Initialize text-to-speech
+        self.tts_engine = pyttsx3.init()
+        self.setup_tts()
+        
+        # Wake words in both languages
+        self.wake_words = {
+            'en': ['jarvis', 'hey jarvis', 'hello jarvis'],
+            'hi': ['जार्विस', 'हे जार्विस', 'हैलो जार्विस']
+        }
+        
+        # Adjust for ambient noise
+        self.calibrate_microphone()
+        
+        print("Voice processor initialized with full audio support")
     
     def setup_tts(self):
         """Setup text-to-speech engine"""
@@ -71,8 +60,6 @@ class VoiceProcessor:
     
     def calibrate_microphone(self):
         """Calibrate microphone for ambient noise"""
-        if not self.audio_available:
-            return
         try:
             print("Calibrating microphone...")
             with self.microphone as source:
@@ -80,12 +67,9 @@ class VoiceProcessor:
             print("Microphone calibrated")
         except Exception as e:
             print(f"Microphone calibration error: {e}")
-            self.audio_available = False
     
     def listen_for_wake_word(self, timeout=1):
         """Listen for wake word or direct commands"""
-        if not self.audio_available:
-            return None
         try:
             with self.microphone as source:
                 # Listen for audio with timeout
@@ -99,7 +83,7 @@ class VoiceProcessor:
     
     def process_audio(self, audio_data):
         """Process audio data and return text and language"""
-        if not self.audio_available or not audio_data:
+        if not audio_data:
             return None, None
             
         try:
@@ -176,10 +160,6 @@ class VoiceProcessor:
     
     def speak(self, text, language='en'):
         """Convert text to speech"""
-        if not self.audio_available:
-            print(f"[TTS] {text}")
-            return
-            
         try:
             # Run TTS in separate thread to avoid blocking
             tts_thread = threading.Thread(target=self._speak_thread, args=(text, language))
@@ -188,13 +168,9 @@ class VoiceProcessor:
             
         except Exception as e:
             print(f"TTS error: {e}")
-            print(f"[TTS] {text}")
     
     def _speak_thread(self, text, language):
         """TTS thread function"""
-        if not self.audio_available or not self.tts_engine:
-            return
-            
         try:
             # Adjust voice for language if needed
             if language == 'hi':
@@ -213,8 +189,7 @@ class VoiceProcessor:
     
     def cleanup(self):
         """Cleanup voice processor"""
-        if self.audio_available and self.tts_engine:
-            try:
-                self.tts_engine.stop()
-            except:
-                pass
+        try:
+            self.tts_engine.stop()
+        except:
+            pass

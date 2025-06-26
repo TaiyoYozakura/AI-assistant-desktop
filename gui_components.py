@@ -107,12 +107,6 @@ class JarvisGUI:
                                     text="Initializing...",
                                     style='Jarvis.TLabel')
         self.status_label.pack(side=tk.TOP, pady=(10, 0))
-        
-        # Audio status indicator
-        self.audio_status_label = ttk.Label(title_frame,
-                                          text="Checking audio system...",
-                                          style='Jarvis.TLabel')
-        self.audio_status_label.pack(side=tk.TOP)
     
     def create_voice_visualization(self):
         """Create voice visualization canvas"""

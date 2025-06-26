@@ -95,6 +95,9 @@ The application follows a modular architecture with clear separation of concerns
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Target deployment: Local system with full audio hardware support (microphone and speakers)
+Voice commands: Primary interaction method with text input as secondary option
+Audio requirements: Full voice recognition and text-to-speech capabilities
 
 ## Changelog
 

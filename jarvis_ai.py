@@ -69,12 +69,6 @@ class JarvisAI:
         self.is_running = True
         self.update_status("Jarvis is online and ready")
         
-        # Check audio availability and update GUI
-        if self.voice_processor.audio_available:
-            self.update_status("Audio system ready - Voice commands available")
-        else:
-            self.update_status("Text-only mode - Voice commands unavailable")
-        
         # Initial greeting
         greeting = self.get_greeting()
         self.send_response(greeting['message'], greeting['language'])
@@ -84,15 +78,6 @@ class JarvisAI:
     
     def listening_loop(self):
         """Main listening loop"""
-        # Check if audio is available
-        if not self.voice_processor.audio_available:
-            self.update_status("Audio not available - Use manual input for commands")
-            self.update_listening_status(False)
-            # Keep the loop running but don't try to listen
-            while self.is_running:
-                time.sleep(1)
-            return
-            
         while self.is_running:
             try:
                 self.update_status("Listening for wake word...")
