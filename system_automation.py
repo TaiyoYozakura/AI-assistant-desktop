@@ -204,9 +204,27 @@ class SystemAutomation:
             elif isinstance(app_info, list):
                 for app_path in app_info:
                     try:
-                        if self._execute_command(app_path):
+                        # Try each path/command in the list
+                        if self.system_os == 'windows':
+                            # Windows-specific launching
+                            if app_path.endswith('.exe'):
+                                subprocess.Popen([app_path], shell=True)
+                            else:
+                                subprocess.Popen(app_path, shell=True)
                             return True
-                    except:
+                        elif self.system_os == 'darwin':
+                            # macOS-specific launching
+                            if app_path in ['code', 'chrome', 'cursor']:
+                                subprocess.Popen([app_path])
+                            else:
+                                subprocess.Popen(['open', '-a', app_path])
+                            return True
+                        else:
+                            # Linux-specific launching
+                            subprocess.Popen([app_path])
+                            return True
+                    except Exception as launch_error:
+                        print(f"Failed to launch {app_path}: {launch_error}")
                         continue
             
             return False
@@ -219,9 +237,12 @@ class SystemAutomation:
         """Execute a system command"""
         try:
             if self.system_os == 'windows':
+                # Use proper Windows command execution
+                subprocess.Popen(command, shell=True, creationflags=subprocess.CREATE_NEW_CONSOLE)
+            elif self.system_os == 'darwin':  # macOS
+                subprocess.Popen(['open', '-a', command])
+            else:  # Linux
                 subprocess.Popen(command, shell=True)
-            else:
-                subprocess.Popen(command.split())
             return True
         except Exception as e:
             print(f"Command execution error: {e}")
@@ -244,28 +265,54 @@ class SystemAutomation:
     def _handle_search_command(self, command, language):
         """Handle web search commands"""
         try:
-            # Extract search query
+            # Extract search query more intelligently
             patterns = self.command_patterns.get(language, self.command_patterns['en'])
             search_terms = patterns['search']
             
-            query = command
-            for term in search_terms:
-                query = query.replace(term, '').strip()
+            query = command.lower()
             
-            if query:
-                search_url = f"https://www.google.com/search?q={query}"
-                webbrowser.open(search_url)
+            # Remove search keywords and common phrases
+            for term in search_terms:
+                query = query.replace(term, '')
+            
+            # Remove common prefixes/suffixes
+            prefixes_to_remove = ['for', 'about', 'on', 'के लिए', 'के बारे में']
+            for prefix in prefixes_to_remove:
+                if query.startswith(prefix):
+                    query = query[len(prefix):].strip()
+            
+            query = query.strip()
+            
+            if query and len(query) > 2:
+                # URL encode the query for safe web search
+                import urllib.parse
+                encoded_query = urllib.parse.quote_plus(query)
+                search_url = f"https://www.google.com/search?q={encoded_query}"
                 
-                if language == 'hi':
-                    return {
-                        'message': f"सर, '{query}' के लिए खोज परिणाम खोले गए हैं।",
-                        'language': 'hi'
-                    }
+                success = webbrowser.open(search_url)
+                
+                if success:
+                    if language == 'hi':
+                        return {
+                            'message': f"सर, '{query}' के लिए गूगल सर्च खोला गया है।",
+                            'language': 'hi'
+                        }
+                    else:
+                        return {
+                            'message': f"Opening Google search for '{query}', sir.",
+                            'language': 'en'
+                        }
                 else:
-                    return {
-                        'message': f"Search results for '{query}' opened, sir.",
-                        'language': 'en'
-                    }
+                    if language == 'hi':
+                        return {
+                            'message': "सर, वेब ब्राउज़र खोलने में समस्या हुई।",
+                            'language': 'hi'
+                        }
+                    else:
+                        return {
+                            'message': "Unable to open web browser, sir.",
+                            'language': 'en'
+                        }
             else:
                 if language == 'hi':
                     return {
@@ -280,7 +327,16 @@ class SystemAutomation:
         
         except Exception as e:
             print(f"Search error: {e}")
-            return None
+            if language == 'hi':
+                return {
+                    'message': f"खोज त्रुटि: {str(e)}",
+                    'language': 'hi'
+                }
+            else:
+                return {
+                    'message': f"Search error: {str(e)}",
+                    'language': 'en'
+                }
     
     def _is_folder_command(self, command, language):
         """Check if command is for opening folders"""
@@ -290,23 +346,81 @@ class SystemAutomation:
     def _handle_folder_command(self, command, language):
         """Handle folder operations (VS Code integration)"""
         try:
-            # For now, open current directory in VS Code
-            subprocess.Popen(['code', '.'])
+            success = False
             
+            # Try different methods to open folder in VS Code
+            if self.system_os == 'windows':
+                try:
+                    # Try VS Code command
+                    subprocess.Popen(['code', '.'], shell=True)
+                    success = True
+                except:
+                    try:
+                        # Alternative VS Code path
+                        subprocess.Popen(['code.cmd', '.'], shell=True)
+                        success = True
+                    except:
+                        # Fallback to file explorer
+                        subprocess.Popen(['explorer', '.'], shell=True)
+                        success = True
+            elif self.system_os == 'darwin':
+                try:
+                    subprocess.Popen(['code', '.'])
+                    success = True
+                except:
+                    # Fallback to Finder
+                    subprocess.Popen(['open', '.'])
+                    success = True
+            else:  # Linux
+                try:
+                    subprocess.Popen(['code', '.'])
+                    success = True
+                except:
+                    # Try common file managers
+                    for fm in ['nautilus', 'dolphin', 'thunar']:
+                        try:
+                            subprocess.Popen([fm, '.'])
+                            success = True
+                            break
+                        except:
+                            continue
+            
+            if success:
+                if language == 'hi':
+                    return {
+                        'message': "सर, वर्तमान फोल्डर खोला गया है।",
+                        'language': 'hi'
+                    }
+                else:
+                    return {
+                        'message': "Current folder opened successfully, sir.",
+                        'language': 'en'
+                    }
+            else:
+                if language == 'hi':
+                    return {
+                        'message': "सर, फोल्डर खोलने में समस्या हुई।",
+                        'language': 'hi'
+                    }
+                else:
+                    return {
+                        'message': "Unable to open folder, sir.",
+                        'language': 'en'
+                    }
+        
+        except Exception as e:
+            print(f"Folder operation error: {e}")
             if language == 'hi':
                 return {
-                    'message': "सर, वर्तमान फोल्डर VS Code में खोला गया है।",
+                    'message': f"फोल्डर ऑपरेशन त्रुटि: {str(e)}",
                     'language': 'hi'
                 }
             else:
                 return {
-                    'message': "Current folder opened in VS Code, sir.",
+                    'message': f"Folder operation error: {str(e)}",
                     'language': 'en'
                 }
-        
-        except Exception as e:
-            print(f"Folder operation error: {e}")
-            return None
+    
     
     def _is_time_command(self, command, language):
         """Check if command is asking for time"""
