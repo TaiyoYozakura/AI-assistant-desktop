@@ -9,6 +9,8 @@ import math
 import threading
 import time
 from datetime import datetime
+from PIL import Image, ImageTk
+import os
 
 class JarvisGUI:
     def __init__(self, root, jarvis_ai):
@@ -32,6 +34,11 @@ class JarvisGUI:
         self.animation_running = False
         self.pulse_value = 0
         self.listening_animation = False
+        self.arc_angle = 0
+        
+        # Load background image
+        self.background_image = None
+        self.load_background_image()
         
         # Initialize GUI
         self.setup_styles()
@@ -40,6 +47,23 @@ class JarvisGUI:
         
         # Start animations
         self.start_animations()
+    
+    def load_background_image(self):
+        """Load and prepare the Iron Man interface background image"""
+        try:
+            bg_path = os.path.join("assets", "jarvis_bg.jpg")
+            if os.path.exists(bg_path):
+                # Load and resize image
+                image = Image.open(bg_path)
+                # Resize to fit window while maintaining aspect ratio
+                image = image.resize((1200, 800), Image.Resampling.LANCZOS)
+                self.background_image = ImageTk.PhotoImage(image)
+                print("Background image loaded successfully")
+            else:
+                print("Background image not found, using default visualization")
+        except Exception as e:
+            print(f"Error loading background image: {e}")
+            self.background_image = None
     
     def setup_styles(self):
         """Setup custom styles for the application"""
@@ -109,44 +133,98 @@ class JarvisGUI:
         self.status_label.pack(side=tk.TOP, pady=(10, 0))
     
     def create_voice_visualization(self):
-        """Create voice visualization canvas"""
+        """Create voice visualization canvas with Iron Man interface"""
         viz_frame = ttk.Frame(self.main_frame, style='Jarvis.TFrame')
         viz_frame.pack(fill=tk.X, pady=(0, 20))
         
         # Canvas for voice visualization
         self.viz_canvas = tk.Canvas(viz_frame, 
-                                  width=400, 
-                                  height=200,
+                                  width=600, 
+                                  height=400,
                                   bg=self.colors['bg'],
                                   highlightthickness=0)
         self.viz_canvas.pack(side=tk.TOP)
+        
+        # Add background image if available
+        if self.background_image:
+            self.bg_image_id = self.viz_canvas.create_image(300, 200, image=self.background_image)
+            # Make background semi-transparent by adding overlay
+            self.viz_canvas.create_rectangle(0, 0, 600, 400, fill=self.colors['bg'], stipple='gray50')
         
         # Initialize visualization elements
         self.viz_elements = []
         self.create_visualization_elements()
     
     def create_visualization_elements(self):
-        """Create elements for voice visualization"""
-        center_x, center_y = 200, 100
+        """Create elements for voice visualization with Iron Man style"""
+        center_x, center_y = 300, 200
         
-        # Create circular elements for visualization
+        # Create multiple orbital rings
+        self.orbital_elements = []
+        
+        # Inner ring - 8 elements
         for i in range(8):
             angle = (i * 45) * math.pi / 180
-            x = center_x + 60 * math.cos(angle)
-            y = center_y + 60 * math.sin(angle)
+            x = center_x + 80 * math.cos(angle)
+            y = center_y + 80 * math.sin(angle)
             
-            circle = self.viz_canvas.create_oval(x-5, y-5, x+5, y+5,
+            circle = self.viz_canvas.create_oval(x-4, y-4, x+4, y+4,
                                                fill=self.colors['primary'],
                                                outline=self.colors['secondary'],
                                                width=2)
-            self.viz_elements.append(circle)
+            self.orbital_elements.append({'element': circle, 'ring': 1, 'index': i})
         
-        # Center circle
-        self.center_circle = self.viz_canvas.create_oval(center_x-20, center_y-20,
-                                                       center_x+20, center_y+20,
-                                                       fill=self.colors['accent'],
+        # Middle ring - 12 elements
+        for i in range(12):
+            angle = (i * 30) * math.pi / 180
+            x = center_x + 120 * math.cos(angle)
+            y = center_y + 120 * math.sin(angle)
+            
+            circle = self.viz_canvas.create_oval(x-3, y-3, x+3, y+3,
+                                               fill=self.colors['accent'],
+                                               outline=self.colors['primary'],
+                                               width=1)
+            self.orbital_elements.append({'element': circle, 'ring': 2, 'index': i})
+        
+        # Outer ring - 16 elements
+        for i in range(16):
+            angle = (i * 22.5) * math.pi / 180
+            x = center_x + 160 * math.cos(angle)
+            y = center_y + 160 * math.sin(angle)
+            
+            circle = self.viz_canvas.create_oval(x-2, y-2, x+2, y+2,
+                                               fill=self.colors['warning'],
+                                               outline=self.colors['accent'],
+                                               width=1)
+            self.orbital_elements.append({'element': circle, 'ring': 3, 'index': i})
+        
+        # Center arc reactor
+        self.center_circle = self.viz_canvas.create_oval(center_x-30, center_y-30,
+                                                       center_x+30, center_y+30,
+                                                       fill=self.colors['bg'],
                                                        outline=self.colors['primary'],
-                                                       width=3)
+                                                       width=4)
+        
+        # Inner core
+        self.inner_core = self.viz_canvas.create_oval(center_x-15, center_y-15,
+                                                    center_x+15, center_y+15,
+                                                    fill=self.colors['accent'],
+                                                    outline=self.colors['secondary'],
+                                                    width=2)
+        
+        # Arc lines
+        self.arc_lines = []
+        for i in range(4):
+            angle = (i * 90) * math.pi / 180
+            x1 = center_x + 20 * math.cos(angle)
+            y1 = center_y + 20 * math.sin(angle)
+            x2 = center_x + 25 * math.cos(angle)
+            y2 = center_y + 25 * math.sin(angle)
+            
+            line = self.viz_canvas.create_line(x1, y1, x2, y2,
+                                             fill=self.colors['primary'],
+                                             width=3)
+            self.arc_lines.append(line)
     
     def create_status_section(self):
         """Create status and information section"""
