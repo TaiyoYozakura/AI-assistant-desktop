@@ -62,10 +62,39 @@ app_paths = {
     'copilot': 'start ms-edge-copilot:',
 }
 
+def open_folder_in_vscode(folder_path):
+    """Opens the specified folder in Visual Studio Code."""
+    code_path = app_paths.get('code')
+    if not code_path:
+        engine.speak("VS Code path is not set in app_paths.")
+        return
+    if not os.path.isdir(folder_path):
+        engine.speak(f"The folder {folder_path} does not exist.")
+        return
+    try:
+        subprocess.Popen([code_path, folder_path])
+        engine.speak(f"Opening folder {folder_path} in VS Code.")
+    except Exception as e:
+        engine.speak("Failed to open folder in VS Code.")
+        print(f"Error: {e}")
+
 def open_app(command):
     """Opens a desktop application based on the command."""
-    # Extract the app name from the command
     app_to_open = command.replace("open", "").strip()
+
+    # Check for folder open in VS Code
+    if app_to_open.startswith("folder") and "in vscode" in app_to_open:
+        parts = app_to_open.split()
+        try:
+            folder_index = parts.index("folder") + 1
+            in_index = parts.index("in")
+            folder_path = " ".join(parts[folder_index:in_index])
+            open_folder_in_vscode(folder_path)
+            return
+        except Exception as e:
+            engine.speak("Sorry, I couldn't parse the folder path to open in VS Code.")
+            print(f"Error: {e}")
+            return
 
     if app_to_open in app_paths:
         engine.speak(f"Opening {app_to_open}")
