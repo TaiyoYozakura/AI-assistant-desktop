@@ -1,0 +1,12 @@
+{
+  "assistant_name": "Jarvis",
+  "hotword": "arise",
+  "password": "vision",
+  "porcupine_access_key": "PgrRNgAgtSqYfP5ka305z425OZNZ98h3e4ursCPGM4GYcMyUOK11qg==",
+  "file_paths": {
+    "log": "assistant.log",
+    "tasks": "tasks.json",
+    "reminders": "reminders.json",
+    "plugins": "assistant/plugins"
+  }
+} 

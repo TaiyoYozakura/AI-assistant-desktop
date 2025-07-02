@@ -1,0 +1,74 @@
+JARVIS-A.I/
+│
+├── assistant/                # Core assistant modules
+│   ├── __init__.py
+│   ├── main.py               # Main entry point
+│   ├── config.py             # Config management
+│   ├── auth.py               # Password authentication
+│   ├── voice.py              # Speech-to-text and TTS
+│   ├── commands/             # Command modules
+│   │   ├── __init__.py
+│   │   ├── apps.py           # Open/close apps
+│   │   ├── websites.py       # Open websites
+│   │   ├── tasks.py          # Task scheduling
+│   │   ├── focus.py          # Focus mode
+│   │   ├── translate.py      # Translation
+│   │   ├── media.py          # Media controls
+│   │   ├── weather.py        # Weather/news
+│   │   ├── wiki.py           # Wikipedia
+│   │   ├── reminders.py      # Reminders
+│   │   ├── alarm.py          # Alarms
+│   │   ├── screenshot.py     # Screenshot
+│   │   ├── system.py         # System controls
+│   │   ├── docs.py           # Documentation
+│   │   └── ...               # More commands
+│   ├── plugins/              # User plugins
+│   ├── gui.py                # Optional GUI
+│   ├── dashboard.py          # Flask web dashboard
+│   ├── animation.py          # Intro animation/sound
+│   ├── notifications.py      # Windows notifications
+│   ├── logger.py             # Logging
+│   ├── dependency_check.py   # Dependency checks
+│   └── utils.py              # Utilities
+│
+├── config.json               # Central config
+├── requirements.txt
+├── README.md
+├── USER_GUIDE.md
+└── run_assistant.py          # Startup script
+
+
+Development Phases
+
+Phase 1: Core Framework
+Config management
+Logging
+Dependency check
+Password authentication
+Voice input/output
+Command parsing (regex-based)
+Plugin loader
+
+Phase 2: Core Commands
+Open/close apps and websites
+Task scheduling
+Reminders/alarms
+System controls
+Screenshot
+Media controls
+
+Phase 3: Advanced Features
+Focus mode (hosts file editing)
+Translation
+Weather/news
+Wikipedia
+Notifications
+Customization (name, hotword, password)
+GUI and web dashboard
+Intro animation/sound
+
+Phase 4: Extensibility
+Plugin system
+Documentation
+
+- Code analysis (screenshot, OCR, language detection with pygments, Claude API integration)

@@ -1,0 +1,103 @@
+2025-07-02 21:59:44,158 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 21:59:44,158 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 21:59:44,898 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 21:59:45,756 [INFO] Listening for command...
+2025-07-02 21:59:50,334 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 21:59:53,263 [INFO] Listening for command...
+2025-07-02 21:59:59,680 [INFO] Heard: open YouTube
+2025-07-02 21:59:59,683 [INFO] Command matched: open_app with ('youtube',)
+2025-07-02 21:59:59,684 [ERROR] App youtube not found.
+2025-07-02 21:59:59,685 [INFO] Assistant says: I don't know how to open youtube.
+2025-07-02 22:00:02,309 [INFO] Listening for command...
+2025-07-02 22:00:07,986 [INFO] Heard: open Guitar
+2025-07-02 22:00:07,988 [INFO] Command matched: open_app with ('guitar',)
+2025-07-02 22:00:07,989 [ERROR] App guitar not found.
+2025-07-02 22:00:07,991 [INFO] Assistant says: I don't know how to open guitar.
+2025-07-02 22:00:10,570 [INFO] Listening for command...
+2025-07-02 22:00:14,752 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:00:17,581 [INFO] Listening for command...
+2025-07-02 22:00:20,554 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:00:23,377 [INFO] Listening for command...
+2025-07-02 22:00:26,596 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:00:29,358 [INFO] Listening for command...
+2025-07-02 22:00:32,328 [INFO] Heard: Technology
+2025-07-02 22:00:32,331 [INFO] Unknown command: technology
+2025-07-02 22:00:32,332 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-02 22:00:35,679 [INFO] Listening for command...
+2025-07-02 22:00:39,966 [INFO] Heard: Technology
+2025-07-02 22:00:39,967 [INFO] Unknown command: technology
+2025-07-02 22:00:39,967 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-02 22:00:43,319 [INFO] Listening for command...
+2025-07-02 22:00:48,570 [INFO] Heard: name two Jarvis
+2025-07-02 22:00:48,570 [INFO] Unknown command: name two jarvis
+2025-07-02 22:00:48,570 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-02 22:00:51,866 [INFO] Listening for command...
+2025-07-02 22:01:10,433 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 22:01:10,434 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 22:01:11,000 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 22:01:11,481 [INFO] Listening for command...
+2025-07-02 22:01:45,102 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 22:01:45,103 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 22:01:45,612 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 22:01:46,026 [INFO] Listening for command...
+2025-07-02 22:01:50,814 [INFO] Heard: open Word
+2025-07-02 22:01:50,815 [INFO] Command matched: open_app with ('word',)
+2025-07-02 22:01:50,967 [INFO] Opened word.
+2025-07-02 22:01:50,967 [INFO] Assistant says: Opening word.
+2025-07-02 22:01:52,744 [INFO] Listening for command...
+2025-07-02 22:01:56,711 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:01:59,513 [INFO] Listening for command...
+2025-07-02 22:02:03,385 [INFO] Heard: go to YouTube
+2025-07-02 22:02:03,388 [INFO] Command matched: open_website with ('youtube',)
+2025-07-02 22:02:03,522 [INFO] Opened youtube.
+2025-07-02 22:02:03,522 [INFO] Assistant says: Opening youtube.
+2025-07-02 22:02:05,441 [INFO] Listening for command...
+2025-07-02 22:02:11,089 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:02:13,826 [INFO] Listening for command...
+2025-07-02 22:02:21,663 [INFO] Heard: biological driver
+2025-07-02 22:02:21,667 [INFO] Unknown command: biological driver
+2025-07-02 22:02:21,668 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-02 22:02:24,982 [INFO] Listening for command...
+2025-07-02 22:02:29,536 [INFO] Heard: new sports
+2025-07-02 22:02:29,537 [INFO] Unknown command: new sports
+2025-07-02 22:02:29,538 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-02 22:02:32,895 [INFO] Listening for command...
+2025-07-02 22:02:36,704 [INFO] Heard: open dogs
+2025-07-02 22:02:36,705 [INFO] Command matched: open_app with ('dogs',)
+2025-07-02 22:02:36,706 [ERROR] App dogs not found.
+2025-07-02 22:02:36,707 [INFO] Assistant says: I don't know how to open dogs.
+2025-07-02 22:02:39,318 [INFO] Listening for command...
+2025-07-02 22:02:42,264 [INFO] Heard: open dogs
+2025-07-02 22:02:42,266 [INFO] Command matched: open_app with ('dogs',)
+2025-07-02 22:02:42,267 [ERROR] App dogs not found.
+2025-07-02 22:02:42,267 [INFO] Assistant says: I don't know how to open dogs.
+2025-07-02 22:02:44,912 [INFO] Listening for command...
+2025-07-02 22:02:52,717 [INFO] Assistant says: Sorry, I didn't catch that.
+2025-07-02 22:23:23,584 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 22:23:23,585 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 22:23:24,132 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 22:23:24,515 [INFO] Listening for command...
+2025-07-02 23:07:17,575 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:07:17,576 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:16:41,408 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:16:41,409 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:22:34,376 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:22:34,377 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:30:12,923 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:30:12,924 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:30:13,408 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 23:42:01,125 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:42:01,126 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:42:01,563 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 23:45:29,283 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:45:29,284 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:45:29,814 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 23:49:07,452 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:49:07,453 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:49:07,924 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-02 23:52:40,802 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 23:52:40,803 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-02 23:52:41,248 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-03 00:08:56,392 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 00:08:56,392 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 00:08:57,046 [INFO] Jarvis started. Awaiting voice commands...
