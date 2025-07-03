@@ -23,6 +23,10 @@ PROCESSES = {
 }
 
 def open_app(app):
+    if app in ('gui', 'assistant'):
+        logger.error(f"'{app}' is not a standalone app. Use 'open assistant' or 'open gui' to launch the assistant GUI.")
+        voice.speak(f"'{app}' is not a standalone app. Please say 'open assistant' or 'open gui' to launch the assistant GUI.")
+        return
     path = APPS.get(app)
     if path:
         try:

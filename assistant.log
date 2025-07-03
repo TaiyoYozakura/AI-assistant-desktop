@@ -101,3 +101,210 @@
 2025-07-03 00:08:56,392 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
 2025-07-03 00:08:56,392 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
 2025-07-03 00:08:57,046 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-03 18:30:31,037 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 18:30:31,038 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 18:30:31,625 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-03 18:38:13,754 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 18:38:13,755 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 18:38:14,235 [INFO] Jarvis started. Awaiting voice commands...
+2025-07-03 18:46:34,365 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 18:46:34,367 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 18:46:34,828 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 18:46:35,135 [INFO] Listening for command...
+2025-07-03 18:48:53,524 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 18:48:53,525 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 18:48:54,042 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 18:49:22,136 [INFO] Command matched: open_app with ('vs',)
+2025-07-03 18:49:22,137 [ERROR] App vs not found.
+2025-07-03 18:49:22,137 [INFO] Assistant says: I don't know how to open vs.
+2025-07-03 18:49:30,054 [INFO] Command matched: open_app with ('chrome',)
+2025-07-03 18:49:30,069 [INFO] Opened chrome.
+2025-07-03 18:49:30,070 [INFO] Assistant says: Opening chrome.
+2025-07-03 18:49:50,213 [ERROR] Error in main loop: 
+2025-07-03 18:49:50,214 [INFO] Assistant says: There was an error.
+2025-07-03 18:49:57,490 [INFO] Command matched: take_screenshot with ()
+2025-07-03 18:49:57,686 [INFO] Screenshot saved as screenshot_20250703_184957.png.
+2025-07-03 18:49:57,686 [INFO] Assistant says: Screenshot saved as screenshot_20250703_184957.png.
+2025-07-03 18:50:08,736 [INFO] Command matched: open_website with ('sleep',)
+2025-07-03 18:50:08,736 [ERROR] Website sleep not found.
+2025-07-03 18:50:08,737 [INFO] Assistant says: I don't know how to open sleep.
+2025-07-03 18:50:14,937 [ERROR] Error in main loop: 
+2025-07-03 18:50:14,939 [INFO] Assistant says: There was an error.
+2025-07-03 18:58:24,926 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 18:58:24,926 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 18:58:25,426 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 18:58:30,703 [INFO] Command matched: open_app with ('gui',)
+2025-07-03 18:58:30,703 [ERROR] App gui not found.
+2025-07-03 18:58:30,704 [INFO] Assistant says: I don't know how to open gui.
+2025-07-03 19:01:10,270 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 19:01:10,273 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 19:01:11,035 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 19:02:04,943 [INFO] Command matched: open_gui with ()
+2025-07-03 19:02:18,678 [ERROR] Error handling command 'activate gui': [E050] Can't find model 'en_core_web_sm'. It doesn't seem to be a Python package or a valid path to a data directory.
+2025-07-03 19:02:18,679 [INFO] Assistant says: There was an error processing your command.
+2025-07-03 19:02:28,535 [INFO] Unknown command: finally
+2025-07-03 19:02:28,536 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:02:35,291 [ERROR] Error in main loop: 
+2025-07-03 19:02:35,292 [INFO] Assistant says: There was an error.
+2025-07-03 19:02:42,726 [INFO] Unknown command: samachar
+2025-07-03 19:02:42,726 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:02:52,483 [ERROR] Error in main loop: 
+2025-07-03 19:02:52,484 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:00,174 [ERROR] Error in main loop: 
+2025-07-03 19:03:00,175 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:08,702 [ERROR] Error in main loop: 
+2025-07-03 19:03:08,703 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:15,486 [ERROR] Error in main loop: 
+2025-07-03 19:03:15,487 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:22,409 [ERROR] Error in main loop: 
+2025-07-03 19:03:22,410 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:27,984 [ERROR] Error in main loop: 
+2025-07-03 19:03:27,985 [INFO] Assistant says: There was an error.
+2025-07-03 19:03:36,746 [ERROR] Error in main loop: 
+2025-07-03 19:03:36,747 [INFO] Assistant says: There was an error.
+2025-07-03 19:08:36,550 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 19:08:36,552 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 19:08:37,261 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 19:08:43,283 [INFO] Command matched: open_gui with ()
+2025-07-03 19:08:56,409 [ERROR] Error handling command 'activate gui': can't invoke "frame" command: application has been destroyed
+2025-07-03 19:08:56,409 [INFO] Assistant says: There was an error processing your command.
+2025-07-03 19:09:05,193 [INFO] Command matched: open_website with ('sleep',)
+2025-07-03 19:09:05,194 [ERROR] Website sleep not found.
+2025-07-03 19:09:05,194 [INFO] Assistant says: I don't know how to open sleep.
+2025-07-03 19:09:12,933 [ERROR] Error in main loop: 
+2025-07-03 19:09:12,935 [INFO] Assistant says: There was an error.
+2025-07-03 19:09:18,255 [ERROR] Error in main loop: 
+2025-07-03 19:09:18,256 [INFO] Assistant says: There was an error.
+2025-07-03 19:11:10,535 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 19:11:10,536 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 19:11:11,274 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 19:11:19,335 [INFO] Unknown command: image ui
+2025-07-03 19:11:19,336 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:11:30,541 [ERROR] Error in main loop: 
+2025-07-03 19:11:30,542 [INFO] Assistant says: There was an error.
+2025-07-03 19:11:38,786 [ERROR] Error in main loop: 
+2025-07-03 19:11:38,787 [INFO] Assistant says: There was an error.
+2025-07-03 19:12:04,224 [INFO] Unknown command: show
+2025-07-03 19:12:04,224 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:12:12,086 [INFO] Command matched: play_audio with ('gui',)
+2025-07-03 19:12:12,421 [INFO] ====== WebDriver manager ======
+2025-07-03 19:12:14,218 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:12:14,329 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:12:14,641 [INFO] There is no [win64] chromedriver "138.0.7204.92" for browser google-chrome "138.0.7204" in cache
+2025-07-03 19:12:14,642 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:12:15,228 [INFO] WebDriver version 138.0.7204.92 selected
+2025-07-03 19:12:15,232 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.92/win32/chromedriver-win32.zip
+2025-07-03 19:12:15,233 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.92/win32/chromedriver-win32.zip
+2025-07-03 19:12:15,484 [INFO] Driver downloading response is 200
+2025-07-03 19:12:20,321 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:12:20,584 [INFO] Driver has been saved in cache [C:\Users\asus\.wdm\drivers\chromedriver\win64\138.0.7204.92]
+2025-07-03 19:12:25,569 [ERROR] Selenium autoplay failed: type object 'By' has no attribute 'tag_name'
+2025-07-03 19:12:25,720 [INFO] Assistant says: Searching for gui on YouTube Music.
+2025-07-03 19:12:32,869 [ERROR] Error in main loop: 
+2025-07-03 19:12:32,869 [INFO] Assistant says: There was an error.
+2025-07-03 19:12:39,327 [ERROR] Error in main loop: 
+2025-07-03 19:12:39,328 [INFO] Assistant says: There was an error.
+2025-07-03 19:12:45,756 [INFO] Unknown command: switch to text
+2025-07-03 19:12:45,757 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:12:53,858 [INFO] Unknown command: start gu
+2025-07-03 19:12:53,859 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:13:03,062 [ERROR] Error in main loop: 
+2025-07-03 19:13:03,063 [INFO] Assistant says: There was an error.
+2025-07-03 19:13:09,717 [INFO] Unknown command: gui
+2025-07-03 19:13:09,717 [INFO] Assistant says: Sorry, I didn't understand that command.
+2025-07-03 19:13:17,961 [ERROR] Error in main loop: 
+2025-07-03 19:13:17,963 [INFO] Assistant says: There was an error.
+2025-07-03 19:14:28,458 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 19:14:28,459 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 19:14:29,181 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 19:14:34,369 [INFO] Command matched: open_gui with ()
+2025-07-03 19:14:56,982 [INFO] Listening for command...
+2025-07-03 19:15:26,788 [INFO] Command matched: open_app with ('commands',)
+2025-07-03 19:15:26,789 [ERROR] App commands not found.
+2025-07-03 19:15:26,790 [INFO] Assistant says: I don't know how to open commands.
+2025-07-03 19:15:41,776 [INFO] Command matched: get_news with ('technology',)
+2025-07-03 19:15:42,208 [INFO] Assistant says: No technology news found.
+2025-07-03 19:15:51,840 [INFO] Command matched: play_audio with ('soulmate',)
+2025-07-03 19:15:51,978 [INFO] ====== WebDriver manager ======
+2025-07-03 19:15:53,782 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:15:53,884 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:15:54,021 [INFO] Driver [C:\Users\asus\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:15:57,749 [ERROR] Selenium autoplay failed: type object 'By' has no attribute 'tag_name'
+2025-07-03 19:15:57,927 [INFO] Assistant says: Searching for soulmate on YouTube Music.
+2025-07-03 19:16:52,429 [INFO] Listening for command...
+2025-07-03 19:16:58,684 [INFO] Heard: set voice volume to one
+2025-07-03 19:16:58,712 [INFO] Unknown command: set voice volume to one
+2025-07-03 19:17:07,467 [INFO] Listening for command...
+2025-07-03 19:17:11,279 [INFO] Heard: tell me a joke
+2025-07-03 19:17:11,305 [INFO] Unknown command: tell me a joke
+2025-07-03 19:17:14,594 [INFO] Listening for command...
+2025-07-03 19:17:20,318 [INFO] Heard: show them uses
+2025-07-03 19:17:20,349 [INFO] Unknown command: show them uses
+2025-07-03 19:17:26,244 [INFO] Listening for command...
+2025-07-03 19:17:30,935 [INFO] Heard: play some music
+2025-07-03 19:17:30,963 [INFO] Command matched: play_audio with ('some music',)
+2025-07-03 19:17:30,964 [INFO] ====== WebDriver manager ======
+2025-07-03 19:17:32,896 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:17:33,006 [INFO] Get LATEST chromedriver version for google-chrome
+2025-07-03 19:17:33,428 [INFO] Driver [C:\Users\asus\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:17:36,986 [ERROR] Selenium autoplay failed: type object 'By' has no attribute 'tag_name'
+2025-07-03 19:17:37,054 [INFO] Assistant says: Searching for some music on YouTube Music.
+2025-07-03 20:06:48,338 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 20:06:48,339 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 20:06:49,069 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 20:06:57,155 [INFO] Command matched: open_gui with ()
+2025-07-03 20:06:57,182 [ERROR] Error handling command 'activate assistant': No module named 'ttkbootstrap'
+2025-07-03 20:06:57,183 [INFO] Assistant says: There was an error processing your command.
+2025-07-03 20:07:06,039 [ERROR] Error in main loop: 
+2025-07-03 20:07:06,040 [INFO] Assistant says: There was an error.
+2025-07-03 20:08:05,619 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 20:08:05,620 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 20:08:06,376 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 20:08:12,333 [INFO] Command matched: open_app with ('assistant',)
+2025-07-03 20:08:12,334 [ERROR] App assistant not found.
+2025-07-03 20:08:12,334 [INFO] Assistant says: I don't know how to open assistant.
+2025-07-03 20:08:24,746 [INFO] Command matched: open_gui with ()
+2025-07-03 20:08:39,616 [ERROR] Error handling command 'activate assistant': 'JarvisGUI' object has no attribute 'header'
+2025-07-03 20:08:39,617 [INFO] Assistant says: There was an error processing your command.
+2025-07-03 20:08:47,818 [INFO] Command matched: open_gui with ()
+2025-07-03 20:08:50,760 [ERROR] Error handling command 'activate assistant': NULL main window
+2025-07-03 20:08:50,761 [INFO] Assistant says: There was an error processing your command.
+2025-07-03 20:08:59,697 [ERROR] Error in main loop: 
+2025-07-03 20:08:59,698 [INFO] Assistant says: There was an error.
+2025-07-03 20:12:43,779 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 20:12:43,780 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 20:12:44,490 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 20:12:49,275 [ERROR] Error in main loop: 
+2025-07-03 20:12:49,275 [INFO] Assistant says: There was an error.
+2025-07-03 20:12:55,213 [ERROR] Error in main loop: 
+2025-07-03 20:12:55,214 [INFO] Assistant says: There was an error.
+2025-07-03 20:13:01,404 [INFO] Command matched: open_app with ('gui',)
+2025-07-03 20:13:01,405 [ERROR] App gui not found.
+2025-07-03 20:13:01,405 [INFO] Assistant says: I don't know how to open gui.
+2025-07-03 20:13:09,977 [ERROR] Error in main loop: 
+2025-07-03 20:13:09,978 [INFO] Assistant says: There was an error.
+2025-07-03 20:13:20,421 [INFO] Command matched: open_gui with ()
+2025-07-03 20:13:26,761 [ERROR] Error in main loop: 
+2025-07-03 20:13:26,763 [INFO] Assistant says: There was an error.
+2025-07-03 20:18:37,897 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 20:18:37,899 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 20:18:38,602 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 20:18:46,681 [ERROR] Error in main loop: 
+2025-07-03 20:18:46,682 [INFO] Assistant says: There was an error.
+2025-07-03 20:18:54,852 [ERROR] Error in main loop: 
+2025-07-03 20:18:54,853 [INFO] Assistant says: There was an error.
+2025-07-03 20:19:01,447 [ERROR] Error in main loop: 
+2025-07-03 20:19:01,448 [INFO] Assistant says: There was an error.
+2025-07-03 20:19:07,553 [INFO] Command matched: open_gui with ()
+2025-07-03 20:19:07,611 [ERROR] Error launching GUI: cannot import name 'tasks' from 'assistant' (C:\Users\asus\Documents\GitHub\JARVIS-A.I\assistant\__init__.py)
+2025-07-03 20:21:19,986 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 20:21:19,986 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
+2025-07-03 20:21:20,714 [INFO] Jarvis started. Awaiting commands...
+2025-07-03 20:21:29,467 [ERROR] Error in main loop: 
+2025-07-03 20:21:29,468 [INFO] Assistant says: There was an error.
+2025-07-03 20:21:39,500 [INFO] Command matched: open_gui with ()
+2025-07-03 20:21:39,566 [ERROR] Error launching GUI: cannot import name 'tasks' from 'assistant' (C:\Users\asus\Documents\GitHub\JARVIS-A.I\assistant\__init__.py)
+2025-07-03 20:21:49,126 [ERROR] Error in main loop: 
+2025-07-03 20:21:49,127 [INFO] Assistant says: There was an error.
+2025-07-03 20:21:55,677 [INFO] Command matched: open_gui with ()
+2025-07-03 20:21:55,679 [ERROR] Error launching GUI: cannot import name 'tasks' from 'assistant' (C:\Users\asus\Documents\GitHub\JARVIS-A.I\assistant\__init__.py)

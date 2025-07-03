@@ -23,4 +23,7 @@ pytesseract
 pygments
 selenium
 webdriver-manager
+SpeechRecognition
+# unittest (standard library)
+ttkbootstrap
 
