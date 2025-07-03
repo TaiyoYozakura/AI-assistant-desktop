@@ -101,6 +101,7 @@
 2025-07-03 00:08:56,392 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
 2025-07-03 00:08:56,392 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
 2025-07-03 00:08:57,046 [INFO] Jarvis started. Awaiting voice commands...
+<<<<<<< HEAD
 2025-07-03 18:30:31,037 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
 2025-07-03 18:30:31,038 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
 2025-07-03 18:30:31,625 [INFO] Jarvis started. Awaiting voice commands...
@@ -308,6 +309,7 @@
 2025-07-03 20:21:49,127 [INFO] Assistant says: There was an error.
 2025-07-03 20:21:55,677 [INFO] Command matched: open_gui with ()
 2025-07-03 20:21:55,679 [ERROR] Error launching GUI: cannot import name 'tasks' from 'assistant' (C:\Users\asus\Documents\GitHub\JARVIS-A.I\assistant\__init__.py)
+<<<<<<< HEAD
 2025-07-03 20:30:13,935 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
 2025-07-03 20:30:13,937 [INFO] Using writeable comtypes cache directory: 'C:\Users\asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\comtypes\gen'
 2025-07-03 20:30:14,550 [INFO] Jarvis started. Awaiting commands...
@@ -355,3 +357,7 @@
 2025-07-03 20:49:17,640 [INFO] Assistant says: finish report [Urgent] [Due: 2024-07-12]
 2025-07-03 20:49:22,259 [INFO] Assistant says: buy milk
 2025-07-03 20:49:24,195 [ERROR] Exception in JarvisGUI.__init__: empty range in randrange(8, -6)
+=======
+>>>>>>> parent of d33eb77 (jarvis 1st updte)
+=======
+>>>>>>> parent of 2d61f6a (updste)

@@ -2,7 +2,7 @@ import re
 from assistant import logger
 
 COMMAND_PATTERNS = [
-    (r'open (?!gui$|assistant$)(.+)', 'open_app'),
+    (r'open (.+)', 'open_app'),
     (r'close (.+)', 'close_app'),
     (r'go to (.+)', 'open_website'),
     (r'add task (.+)', 'add_task'),
@@ -31,12 +31,6 @@ COMMAND_PATTERNS = [
     (r'open commands', 'open_commands'),
     (r'goto sleep', 'goto_sleep'),
     (r'open gui', 'open_gui'),
-    (r'open assistant', 'open_gui'),
-    (r'launch assistant', 'open_gui'),
-    (r'show assistant', 'open_gui'),
-    (r'start assistant', 'open_gui'),
-    (r'display assistant', 'open_gui'),
-    (r'activate assistant', 'open_gui'),
     (r'analyze code on screen', 'analyze_code_on_screen'),
 ]
 

@@ -3,6 +3,6 @@
 
 def add_event_to_calendar(event):
     pass
- 
+
 def send_email(recipient, subject, body):
     pass 
