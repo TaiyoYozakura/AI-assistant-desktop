@@ -6,8 +6,8 @@ from tkinter import scrolledtext
 from datetime import datetime
 import threading
 import psutil
-from assistant import logger, voice, tasks  # Move import to top to avoid linter error
-from assistant.commands import command_parser, apps, websites, reminders, alarm, screenshot, system, media, translate, weather, wiki, focus, docs
+from assistant import logger, voice
+from assistant.commands import command_parser, apps, websites, reminders, alarm, screenshot, system, media, translate, weather, wiki, focus, docs, tasks
 from assistant.themes import THEMES, set_theme, get_theme
 from assistant.profiles import profiles, set_user, get_user, save_profiles
 from assistant.voice_settings import VOICE_SETTINGS, set_voice, set_rate, set_volume, get_settings
@@ -34,17 +34,17 @@ class JarvisGUI:
         self.low_battery_announced = False
         self.full_battery_announced = False
         self.current_profile = None
-        self.anim_canvas: Optional[tk.Canvas] = None
-        self.pulse_circle: Optional[int] = None
-        self.display: Optional[scrolledtext.ScrolledText] = None
-        self.time_label: Optional[ttk.Label] = None
-        self.battery_label: Optional[ttk.Label] = None
-        self.bg_canvas: Optional[tk.Canvas] = None
-        self.waveform_canvas: Optional[tk.Canvas] = None
-        self.waveform_animating: bool = False
-        self.progress_bar: Optional[ttk.Progressbar] = None
-        self.task_listbox: Optional[tk.Listbox] = None
-        self.tasks_data: list = []
+        self.anim_canvas = None
+        self.pulse_circle = None
+        self.display = None
+        self.time_label = None
+        self.battery_label = None
+        self.bg_canvas = None
+        self.waveform_canvas = None
+        self.waveform_animating = False
+        self.progress_bar = None
+        self.task_listbox = None
+        self.tasks_data = []
         self.task_categories = ['Work', 'Personal', 'Urgent', 'Other']
         self.selected_category = tk.StringVar(value='All')
         self.task_search_var = tk.StringVar()
@@ -52,6 +52,8 @@ class JarvisGUI:
         self.redo_stack = []
         self.sidebar_buttons = ['Tasks', 'Reminders', 'History', 'Settings', 'Fun', 'Calendar', 'Voice']
         self.dark_mode = True
+        self.pulse_growing = True
+        self.pulse_radius = 20
         self.build_profile_selector()
         self.build_ui()
         self.animate_pulse()
@@ -536,7 +538,6 @@ class JarvisGUI:
     def get_tasks(self):
         # Replace with actual tasks module integration
         try:
-            from assistant.commands import tasks
             return tasks.show_tasks(self.config) or []
         except Exception:
             return []

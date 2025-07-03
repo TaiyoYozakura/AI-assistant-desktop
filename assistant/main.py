@@ -12,15 +12,20 @@ import threading
 import logging
 
 def launch_gui_safe(config):
+    print('[DEBUG] Entering launch_gui_safe')
     if not hasattr(launch_gui_safe, 'running') or not launch_gui_safe.running:
         launch_gui_safe.running = True
         try:
             from assistant import gui
+            print('[DEBUG] Import successful, calling gui.launch_gui')
             gui.launch_gui(config)
+            print('[DEBUG] gui.launch_gui returned')
         except Exception as e:
+            print(f'[DEBUG] Exception in launch_gui_safe: {e}')
             logging.error(f"Error launching GUI: {e}")
         finally:
             launch_gui_safe.running = False
+    print('[DEBUG] Exiting launch_gui_safe')
 
 def start_assistant(config):
     logger.info(f"{config['assistant_name']} started. Awaiting commands...")
