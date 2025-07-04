@@ -2,35 +2,37 @@
 # Core modules needed for basic functionality
 
 # Voice Recognition & Speech
-pyttsx3==2.90
-SpeechRecognition==3.10.0
-PyAudio==0.2.11
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
 
 # System Integration
-pyautogui==0.9.54
-pynput==1.7.6
-plyer==2.1.0
+pyautogui>=0.9.54
+pynput>=1.7.6
+plyer>=2.1.0
 
 # Web & Data
-requests==2.31.0
-beautifulsoup4==4.12.2
-lxml==4.9.3
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
 
 # Media & Audio
-pygame==2.5.2
-playsound==1.3.0
-gTTS==2.3.2
+pygame>=2.5.2
+playsound>=1.3.0
+gTTS>=2.3.2
 
 # Data Visualization
-matplotlib==3.7.2
-numpy==1.24.3
+matplotlib>=3.7.0
+numpy>=1.24.0
 
 # Communication
-pywhatkit==5.4
-googletrans==4.0.0rc1
+pywhatkit>=5.4
+googletrans>=4.0.0rc1
 
 # Utilities
-speedtest-cli==2.1.3
-wolframalpha==5.0.0
-wikipedia==1.4.0
-Pillow==10.0.0 
+speedtest-cli>=2.1.3
+wikipedia>=1.4.0
+Pillow>=10.0.0
+
+# Optional - Install separately if needed
+# wolframalpha>=5.0.0
+# PyAudio>=0.2.11 

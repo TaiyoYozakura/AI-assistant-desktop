@@ -37,6 +37,17 @@ class DependencyInstaller:
             print("  ❌ Failed to upgrade pip")
             return False
     
+    def install_setuptools(self):
+        """Install/upgrade setuptools"""
+        print("\n🔧 Installing setuptools...")
+        try:
+            subprocess.check_call([sys.executable, "-m", "pip", "install", "--upgrade", "setuptools", "wheel"])
+            print("  ✅ setuptools installed successfully")
+            return True
+        except subprocess.CalledProcessError:
+            print("  ❌ Failed to install setuptools")
+            return False
+    
     def install_pipwin(self):
         """Install pipwin for Windows-specific packages"""
         print("\n🔧 Installing pipwin (for Windows compatibility)...")
@@ -70,32 +81,30 @@ class DependencyInstaller:
         """Install modules individually with error handling"""
         print("\n🔧 Installing modules individually...")
         
-        # Core modules (essential)
+        # Core modules (essential) - more flexible versions
         core_modules = [
-            "pyttsx3==2.90",
-            "SpeechRecognition==3.10.0",
-            "pyautogui==0.9.54",
-            "requests==2.31.0",
-            "beautifulsoup4==4.12.2",
-            "pygame==2.5.2",
-            "plyer==2.1.0",
-            "matplotlib==3.7.2",
-            "numpy==1.24.3",
-            "pywhatkit==5.4",
-            "googletrans==4.0.0rc1",
-            "speedtest-cli==2.1.3",
-            "wikipedia==1.4.0",
-            "Pillow==10.0.0"
+            "pyttsx3>=2.90",
+            "SpeechRecognition>=3.10.0",
+            "pyautogui>=0.9.54",
+            "requests>=2.31.0",
+            "beautifulsoup4>=4.12.2",
+            "pygame>=2.5.2",
+            "plyer>=2.1.0",
+            "matplotlib>=3.7.0",
+            "numpy>=1.24.0",
+            "pywhatkit>=5.4",
+            "googletrans>=4.0.0rc1",
+            "speedtest-cli>=2.1.3",
+            "wikipedia>=1.4.0",
+            "Pillow>=10.0.0"
         ]
         
         # Optional modules (may fail on some systems)
         optional_modules = [
-            "PyAudio==0.2.11",
-            "pynput==1.7.6",
-            "playsound==1.3.0",
-            "gTTS==2.3.2",
-            "wolframalpha==5.0.0",
-            "lxml==4.9.3"
+            "pynput>=1.7.6",
+            "playsound>=1.3.0",
+            "gTTS>=2.3.2",
+            "lxml>=4.9.3"
         ]
         
         # Install core modules
@@ -105,11 +114,11 @@ class DependencyInstaller:
                 subprocess.check_call([
                     sys.executable, "-m", "pip", "install", module
                 ])
-                self.install_results[module.split('==')[0]] = "PASSED"
-                print(f"    ✅ {module.split('==')[0]} - PASSED")
+                self.install_results[module.split('>=')[0]] = "PASSED"
+                print(f"    ✅ {module.split('>=')[0]} - PASSED")
             except subprocess.CalledProcessError:
-                self.install_results[module.split('==')[0]] = "FAILED"
-                print(f"    ❌ {module.split('==')[0]} - FAILED")
+                self.install_results[module.split('>=')[0]] = "FAILED"
+                print(f"    ❌ {module.split('>=')[0]} - FAILED")
         
         # Install optional modules
         print("  📦 Installing optional modules...")
@@ -118,13 +127,40 @@ class DependencyInstaller:
                 subprocess.check_call([
                     sys.executable, "-m", "pip", "install", module
                 ])
-                self.install_results[module.split('==')[0]] = "PASSED"
-                print(f"    ✅ {module.split('==')[0]} - PASSED")
+                self.install_results[module.split('>=')[0]] = "PASSED"
+                print(f"    ✅ {module.split('>=')[0]} - PASSED")
             except subprocess.CalledProcessError:
-                self.install_results[module.split('==')[0]] = "FAILED"
-                print(f"    ❌ {module.split('==')[0]} - FAILED")
+                self.install_results[module.split('>=')[0]] = "FAILED"
+                print(f"    ❌ {module.split('>=')[0]} - FAILED")
         
         return True
+    
+    def install_problematic_modules(self):
+        """Install modules that might need special handling"""
+        print("\n🔧 Installing problematic modules with special handling...")
+        
+        # Try to install PyAudio using pipwin
+        try:
+            subprocess.check_call([sys.executable, "-m", "pipwin", "install", "pyaudio"])
+            self.install_results["PyAudio"] = "PASSED"
+            print("    ✅ PyAudio - PASSED (via pipwin)")
+        except subprocess.CalledProcessError:
+            try:
+                subprocess.check_call([sys.executable, "-m", "pip", "install", "PyAudio"])
+                self.install_results["PyAudio"] = "PASSED"
+                print("    ✅ PyAudio - PASSED (via pip)")
+            except subprocess.CalledProcessError:
+                self.install_results["PyAudio"] = "FAILED"
+                print("    ❌ PyAudio - FAILED (try manual installation)")
+        
+        # Try to install wolframalpha
+        try:
+            subprocess.check_call([sys.executable, "-m", "pip", "install", "wolframalpha"])
+            self.install_results["wolframalpha"] = "PASSED"
+            print("    ✅ wolframalpha - PASSED")
+        except subprocess.CalledProcessError:
+            self.install_results["wolframalpha"] = "FAILED"
+            print("    ❌ wolframalpha - FAILED (optional)")
     
     def test_imports(self):
         """Test if key modules can be imported"""
@@ -173,6 +209,10 @@ class DependencyInstaller:
         else:
             print(f"⚠️  {failed_modules} module(s) failed to install.")
             print("Some features may not work properly.")
+            print("\n💡 Troubleshooting tips:")
+            print("  - Try running: pip install --upgrade setuptools wheel")
+            print("  - For PyAudio: pip install pipwin && pipwin install pyaudio")
+            print("  - For wolframalpha: pip install wolframalpha (optional)")
         
         print("="*60)
     
@@ -189,6 +229,9 @@ class DependencyInstaller:
         # Upgrade pip
         self.upgrade_pip()
         
+        # Install setuptools
+        self.install_setuptools()
+        
         # Install pipwin (for Windows)
         self.install_pipwin()
         
@@ -196,6 +239,9 @@ class DependencyInstaller:
         if not self.install_from_requirements():
             print("  ⚠️  Requirements file installation failed, trying individual modules...")
             self.install_individual_modules()
+        
+        # Install problematic modules separately
+        self.install_problematic_modules()
         
         # Test imports
         self.test_imports()
