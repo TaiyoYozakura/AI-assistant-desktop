@@ -1,1 +1,0 @@
-# Remove all tkinter and GUI-related code from this file. 
