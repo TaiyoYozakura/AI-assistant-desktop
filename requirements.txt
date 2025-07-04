@@ -10,9 +10,7 @@ pyautogui
 requests
 pywin32
 plyer
-pillow
 playsound
-tkintervideo
 pvporcupine
 spacy
 google-api-python-client
@@ -23,4 +21,5 @@ pytesseract
 pygments
 selenium
 webdriver-manager
+tkinter
 

@@ -30,7 +30,6 @@ COMMAND_PATTERNS = [
     (r'change password to (.+)', 'change_password'),
     (r'open commands', 'open_commands'),
     (r'goto sleep', 'goto_sleep'),
-    (r'open gui', 'open_gui'),
     (r'analyze code on screen', 'analyze_code_on_screen'),
 ]
 

@@ -6,28 +6,10 @@ import getpass
 import pvporcupine
 import pyaudio
 import struct
-<<<<<<< HEAD
 import json
 import speech_recognition as sr
 import threading
 import logging
-
-def launch_gui_safe(config):
-    if not hasattr(launch_gui_safe, 'running') or not launch_gui_safe.running:
-        launch_gui_safe.running = True
-        try:
-            from assistant import gui
-            gui.launch_gui(config)
-        except Exception as e:
-            logging.error(f"Error launching GUI: {e}")
-        finally:
-            launch_gui_safe.running = False
-<<<<<<< HEAD
-    print('[DEBUG] Exiting launch_gui_safe')
-=======
->>>>>>> parent of d33eb77 (jarvis 1st updte)
-=======
->>>>>>> parent of 2d61f6a (updste)
 
 def start_assistant(config):
     logger.info(f"{config['assistant_name']} started. Awaiting voice commands...")
@@ -202,10 +184,6 @@ def start_assistant(config):
                             voice.speak("Shutting down. Goodbye!")
                             logger.info("Assistant shutting down by command.")
                             sys.exit(0)
-                        elif action == 'open_gui':
-                            from assistant import gui
-                            gui.launch_gui(config)
-                            break
                         else:
                             voice.speak("Sorry, I didn't understand that command.")
                     except Exception as e:
