@@ -1,0 +1,71 @@
+# JARVIS AI Assistant - Git Ignore File
+
+# Configuration files with sensitive data
+config.json
+jarvis/config/config.json
+jarvis/config/github_token.txt
+jarvis/config/github_username.txt
+jarvis/config/password.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Media files (optional - uncomment if you don't want to track media)
+# src/media/
+
+# Test outputs
+test_outputs/
+*.test 

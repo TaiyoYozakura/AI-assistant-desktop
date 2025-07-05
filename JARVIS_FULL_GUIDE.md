@@ -48,6 +48,7 @@ cd JARVIS-A.I
 # Run the automated installer
 src/utils/install_dependencies.bat
 
+
 # Or manually install dependencies
 pip install -r src/utils/requirements.txt
 ```
@@ -58,7 +59,7 @@ pip install -r src/utils/requirements.txt
 python src/core/main.py
 
 # Enter password when prompted
-# Say "wake up" to activate
+# Say "Arise" to activate
 # Use voice commands to interact
 # Say "go to sleep" to deactivate
 ```
@@ -90,12 +91,25 @@ JARVIS-A.I/
 │   │   ├── installer.py          # Dependency installer
 │   │   └── file.py               # File utilities
 │   │
+│   ├── features/                 # Extended features directory
+│   │   ├── github_repo.py        # GitHub repository management
+│   │   └── README.md             # Features documentation
+│   │
+│   ├── test/                     # Test files directory
+│   │   ├── test_startup.py       # Startup and authentication tests
+│   │   ├── test_github_repo.py   # GitHub feature tests
+│   │   ├── test_confirmation.py  # Confirmation system tests
+│   │   ├── test_jarvis.py        # Comprehensive JARVIS tests
+│   │   └── README.md             # Test suite documentation
+│   │
 │   ├── data/                     # Data storage directory
 │   │   ├── password.txt          # Access password
 │   │   ├── tasks.txt             # Daily task schedule
 │   │   ├── memory.txt            # Remembered information
 │   │   ├── focus.txt             # Focus session times
-│   │   └── alarm_time.txt        # Alarm settings
+│   │   ├── alarm_time.txt        # Alarm settings
+│   │   ├── github_token.txt      # GitHub access token
+│   │   └── github_username.txt   # GitHub username
 │   │
 │   ├── media/                    # Media files directory
 │   │   ├── audio/                # Audio files
@@ -107,7 +121,6 @@ JARVIS-A.I/
 │   │   └── commands.md           # Voice commands reference
 │   │
 │   └── utils/                    # Utility scripts
-│       ├── test_jarvis.py        # Comprehensive test suite
 │       ├── install_dependencies.py # Automated installer
 │       ├── requirements.txt      # Essential dependencies
 │       ├── req_modules.txt       # Complete module list
@@ -154,7 +167,7 @@ pip install -r src/utils/req_modules.txt
 ### **🚀 Getting Started**
 | Command | Description |
 |---------|-------------|
-| `wake up` | Activate JARVIS assistant |
+| `Arise` | Activate JARVIS assistant |
 | `go to sleep` | Deactivate JARVIS assistant |
 | `finally sleep` | Exit JARVIS completely |
 
@@ -189,6 +202,13 @@ pip install -r src/utils/req_modules.txt
 |---------|-------------|
 | `whatsapp` | Send WhatsApp message |
 | `translate [text]` | Translate text to different languages |
+
+### **🔗 GitHub Management**
+| Command | Description |
+|---------|-------------|
+| `create github repository [name]` | Create new GitHub repository with voice confirmation |
+| `create github repo [name]` | Create new GitHub repository with voice confirmation |
+| `make github repository [name]` | Create new GitHub repository with voice confirmation |
 
 ### **🧮 Calculations**
 | Command | Description |
@@ -256,7 +276,7 @@ pip install -r src/utils/req_modules.txt
 - **Google Speech Recognition API**: High-accuracy voice input
 - **Noise Reduction**: Built-in noise filtering
 - **Multiple Language Support**: English (Indian accent optimized)
-- **Wake Word System**: "wake up" to activate, "go to sleep" to deactivate
+- **Wake Word System**: "Arise" to activate, "go to sleep" to deactivate
 
 ### **🗣️ Text-to-Speech**
 - **Natural Voice**: Human-like speech synthesis
@@ -297,6 +317,15 @@ pip install -r src/utils/req_modules.txt
 - **WhatsApp Integration**: Send messages via WhatsApp Web
 - **Translation Services**: Multi-language translation
 - **Voice Output**: Translated text with voice pronunciation
+
+### **🔗 GitHub Management**
+- **Repository Creation**: Create GitHub repositories via voice commands
+- **Confirmation System**: Voice confirmation before repository creation
+- **Repository Existence Check**: Automatically detect existing repositories
+- **VS Code Integration**: Open repositories directly in VS Code
+- **Privacy Options**: Choose between public and private repositories
+- **Local Cloning**: Automatically clone repositories to local machine
+- **Token Management**: Secure storage of GitHub credentials
 
 ### **🎮 Entertainment**
 - **Rock Paper Scissors**: Voice-controlled game
