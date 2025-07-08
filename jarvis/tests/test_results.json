@@ -1,192 +1,216 @@
 {
-  "timestamp": "2025-07-05T14:36:15.858266",
-  "duration": 34.809596,
+  "timestamp": "2025-07-08T20:25:54.026064",
+  "duration": 27.40757,
   "results": [
     {
       "test": "Config Loading",
       "status": "PASS",
       "message": "Configuration loaded successfully",
-      "timestamp": "2025-07-05T14:36:15.859169"
+      "timestamp": "2025-07-08T20:25:54.026064"
     },
     {
       "test": "Config Saving",
       "status": "PASS",
       "message": "Configuration saved successfully",
-      "timestamp": "2025-07-05T14:36:15.860638"
+      "timestamp": "2025-07-08T20:25:54.028063"
     },
     {
       "test": "Speech Synthesis",
       "status": "PASS",
       "message": "Speech engine working correctly",
-      "timestamp": "2025-07-05T14:36:18.081254"
+      "timestamp": "2025-07-08T20:25:56.674933"
     },
     {
       "test": "Voice Recognition",
       "status": "PASS",
       "message": "Speech recognizer initialized successfully",
-      "timestamp": "2025-07-05T14:36:18.153346"
+      "timestamp": "2025-07-08T20:25:56.796043"
     },
     {
       "test": "GitHub Token",
       "status": "PASS",
       "message": "GitHub token configured",
-      "timestamp": "2025-07-05T14:36:18.569467"
+      "timestamp": "2025-07-08T20:25:57.385910"
     },
     {
       "test": "GitHub Username",
       "status": "PASS",
       "message": "GitHub username configured",
-      "timestamp": "2025-07-05T14:36:18.569467"
+      "timestamp": "2025-07-08T20:25:57.385910"
     },
     {
       "test": "Repo Name Extraction: 'create github repository my test app'",
       "status": "PASS",
       "message": "Extracted: my_test_app",
-      "timestamp": "2025-07-05T14:36:18.569467"
+      "timestamp": "2025-07-08T20:25:57.385910"
     },
     {
       "test": "Repo Name Extraction: 'make github repo calculator'",
       "status": "PASS",
       "message": "Extracted: calculator",
-      "timestamp": "2025-07-05T14:36:18.570457"
+      "timestamp": "2025-07-08T20:25:57.385910"
     },
     {
       "test": "Repo Name Extraction: 'create github repository python web app'",
       "status": "PASS",
       "message": "Extracted: python_web_app",
-      "timestamp": "2025-07-05T14:36:18.570457"
+      "timestamp": "2025-07-08T20:25:57.385910"
     },
     {
       "test": "Calculator: 2+2",
       "status": "PASS",
       "message": "Calculation executed without error",
-      "timestamp": "2025-07-05T14:36:23.731239"
+      "timestamp": "2025-07-08T20:26:02.607287"
     },
     {
       "test": "Calculator: 10-5",
       "status": "PASS",
       "message": "Calculation executed without error",
-      "timestamp": "2025-07-05T14:36:28.032179"
+      "timestamp": "2025-07-08T20:26:06.868886"
     },
     {
       "test": "Calculator: 3*4",
       "status": "PASS",
       "message": "Calculation executed without error",
-      "timestamp": "2025-07-05T14:36:32.289443"
+      "timestamp": "2025-07-08T20:26:11.119019"
     },
     {
       "test": "Calculator: 15/3",
       "status": "PASS",
       "message": "Calculation executed without error",
-      "timestamp": "2025-07-05T14:36:36.511797"
+      "timestamp": "2025-07-08T20:26:15.407008"
     },
     {
       "test": "Search Imports",
       "status": "PASS",
       "message": "Search functions imported successfully",
-      "timestamp": "2025-07-05T14:36:50.248748"
+      "timestamp": "2025-07-08T20:26:20.823151"
     },
     {
       "test": "Web Search Dependencies",
       "status": "PASS",
       "message": "Web search dependencies available",
-      "timestamp": "2025-07-05T14:36:50.248748"
+      "timestamp": "2025-07-08T20:26:20.823151"
     },
     {
       "test": "App Manager Imports",
       "status": "PASS",
       "message": "App manager functions imported successfully",
-      "timestamp": "2025-07-05T14:36:50.251746"
+      "timestamp": "2025-07-08T20:26:20.832583"
     },
     {
       "test": "PyAutoGUI",
       "status": "PASS",
       "message": "PyAutoGUI available for app control",
-      "timestamp": "2025-07-05T14:36:50.253008"
+      "timestamp": "2025-07-08T20:26:20.832583"
     },
     {
       "test": "Focus Mode Imports",
       "status": "PASS",
       "message": "Focus mode functions imported successfully",
-      "timestamp": "2025-07-05T14:36:50.631496"
+      "timestamp": "2025-07-08T20:26:21.367883"
     },
     {
       "test": "Focus Graph Dependencies",
       "status": "PASS",
       "message": "Matplotlib available for focus analytics",
-      "timestamp": "2025-07-05T14:36:50.632084"
+      "timestamp": "2025-07-08T20:26:21.367883"
     },
     {
       "test": "Media Control Imports",
       "status": "PASS",
       "message": "Media control functions imported successfully",
-      "timestamp": "2025-07-05T14:36:50.642092"
+      "timestamp": "2025-07-08T20:26:21.383918"
     },
     {
       "test": "Media Control Dependencies",
       "status": "PASS",
       "message": "Pynput available for volume control",
-      "timestamp": "2025-07-05T14:36:50.643091"
+      "timestamp": "2025-07-08T20:26:21.384788"
     },
     {
       "test": "WhatsApp Import",
       "status": "PASS",
       "message": "WhatsApp function imported successfully",
-      "timestamp": "2025-07-05T14:36:50.645182"
+      "timestamp": "2025-07-08T20:26:21.387787"
     },
     {
       "test": "WhatsApp Dependencies",
       "status": "PASS",
       "message": "PyWhatKit available for WhatsApp integration",
-      "timestamp": "2025-07-05T14:36:50.645746"
+      "timestamp": "2025-07-08T20:26:21.388515"
     },
     {
       "test": "Translation Import",
       "status": "PASS",
       "message": "Translation function imported successfully",
-      "timestamp": "2025-07-05T14:36:50.656836"
+      "timestamp": "2025-07-08T20:26:21.411630"
     },
     {
       "test": "Translation Dependencies",
       "status": "PASS",
       "message": "Googletrans available for translation",
-      "timestamp": "2025-07-05T14:36:50.657839"
+      "timestamp": "2025-07-08T20:26:21.412616"
     },
     {
       "test": "News Reader Import",
       "status": "PASS",
       "message": "News reader function imported successfully",
-      "timestamp": "2025-07-05T14:36:50.659936"
+      "timestamp": "2025-07-08T20:26:21.414619"
     },
     {
       "test": "News Reader Dependencies",
       "status": "PASS",
       "message": "Requests available for news fetching",
-      "timestamp": "2025-07-05T14:36:50.660844"
+      "timestamp": "2025-07-08T20:26:21.415088"
     },
     {
       "test": "Game Import",
       "status": "PASS",
       "message": "Game function imported successfully",
-      "timestamp": "2025-07-05T14:36:50.662948"
+      "timestamp": "2025-07-08T20:26:21.417194"
     },
     {
       "test": "Alarm Import",
       "status": "PASS",
       "message": "Alarm function imported successfully",
-      "timestamp": "2025-07-05T14:36:50.665836"
+      "timestamp": "2025-07-08T20:26:21.420097"
     },
     {
       "test": "Config File Read",
       "status": "PASS",
       "message": "Configuration file readable",
-      "timestamp": "2025-07-05T14:36:50.666838"
+      "timestamp": "2025-07-08T20:26:21.420480"
     },
     {
       "test": "Config Directory",
       "status": "PASS",
       "message": "Configuration directory exists",
-      "timestamp": "2025-07-05T14:36:50.666838"
+      "timestamp": "2025-07-08T20:26:21.420480"
+    },
+    {
+      "test": "Code Scanner Import",
+      "status": "PASS",
+      "message": "Code scanner class imported successfully",
+      "timestamp": "2025-07-08T20:26:21.432633"
+    },
+    {
+      "test": "Screenshot Directory",
+      "status": "PASS",
+      "message": "Screenshot directory exists",
+      "timestamp": "2025-07-08T20:26:21.432633"
+    },
+    {
+      "test": "API Key",
+      "status": "FAIL",
+      "message": "API key not found",
+      "timestamp": "2025-07-08T20:26:21.432633"
+    },
+    {
+      "test": "PyAutoGUI",
+      "status": "PASS",
+      "message": "PyAutoGUI available for screenshots",
+      "timestamp": "2025-07-08T20:26:21.432633"
     }
   ]
 }

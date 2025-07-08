@@ -30,7 +30,8 @@ class JarvisTester:
             'main', 'greeting', 'alarm', 'intro', 'focus_mode', 
             'focus_graph', 'calendar', 'calculator', 'search', 
             'app_manager', 'whatsapp_sender', 'news_reader', 
-            'translator', 'game', 'keyboard', 'installer', 'file'
+            'translator', 'game', 'keyboard', 'installer', 'file',
+            'code_scanner'
         ]
         
         for module in modules_to_test:
@@ -276,6 +277,43 @@ class JarvisTester:
             self.results["Keyboard Control Functions"] = "FAILED"
             print(f"  ❌ Keyboard control functions - FAILED ({str(e)})")
     
+    def test_code_scanner(self):
+        """Test code scanner functionality"""
+        print("\n🔍 Testing Code Scanner...")
+        
+        try:
+            from features.code_scanner import CodeScanner
+            scanner = CodeScanner()
+            
+            # Test screenshot directory exists
+            if os.path.exists(scanner.screenshot_dir):
+                self.results["Code Scanner Directory"] = "PASSED"
+                print("  ✅ Screenshot directory - PASSED")
+            else:
+                self.results["Code Scanner Directory"] = "FAILED"
+                print("  ❌ Screenshot directory - FAILED (Directory not found)")
+            
+            # Test API key loading
+            if scanner.api_key:
+                self.results["Code Scanner API Key"] = "PASSED"
+                print("  ✅ API key loading - PASSED")
+            else:
+                self.results["Code Scanner API Key"] = "FAILED"
+                print("  ❌ API key loading - FAILED (API key not found)")
+            
+            # Test screenshot functionality
+            try:
+                import pyautogui
+                self.results["Screenshot Capability"] = "PASSED"
+                print("  ✅ Screenshot capability - PASSED")
+            except Exception as e:
+                self.results["Screenshot Capability"] = "FAILED"
+                print(f"  ❌ Screenshot capability - FAILED ({str(e)})")
+            
+        except Exception as e:
+            self.results["Code Scanner Module"] = "FAILED"
+            print(f"  ❌ Code scanner module - FAILED ({str(e)})")
+    
     def generate_report(self):
         """Generate comprehensive test report"""
         print("\n" + "="*60)
@@ -329,6 +367,7 @@ class JarvisTester:
         self.test_focus_mode()
         self.test_game_functionality()
         self.test_keyboard_control()
+        self.test_code_scanner()
         
         self.generate_report()
 
@@ -338,4 +377,4 @@ def main():
     tester.run_all_tests()
 
 if __name__ == "__main__":
-    main() 
+    main()

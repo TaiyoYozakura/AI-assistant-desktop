@@ -1,38 +1,119 @@
-# JARVIS A.I. - Essential Requirements
-# Core modules needed for basic functionality
+# JARVIS A.I. - Complete Requirements
+# All modules needed for full functionality
 
-# Voice Recognition & Speech
+# =============================================================================
+# CORE VOICE RECOGNITION & SPEECH
+# =============================================================================
+
+# Text-to-Speech Engine
 pyttsx3>=2.90
+
+# Speech Recognition
 SpeechRecognition>=3.10.0
 
-# System Integration
+# Audio Processing
+PyAudio>=0.2.11
+
+# =============================================================================
+# SYSTEM INTEGRATION & AUTOMATION
+# =============================================================================
+
+# System Automation (Mouse/Keyboard Control)
 pyautogui>=0.9.54
+
+# Keyboard Input Control
 pynput>=1.7.6
+
+# System Notifications
 plyer>=2.1.0
 
-# Web & Data
+# =============================================================================
+# WEB SCRAPING & REQUESTS
+# =============================================================================
+
+# HTTP Requests Library
 requests>=2.31.0
+
+# Web Scraping
 beautifulsoup4>=4.12.2
+
+# HTML Parser
 lxml>=4.9.3
 
-# Media & Audio
+# =============================================================================
+# MEDIA & AUDIO PROCESSING
+# =============================================================================
+
+# Audio/Video Playback
 pygame>=2.5.2
+
+# Audio File Processing
 playsound>=1.3.0
+
+# Text-to-Speech (Google)
 gTTS>=2.3.2
+
+# =============================================================================
+# DATA VISUALIZATION & ANALYSIS
+# =============================================================================
 
 # Data Visualization
 matplotlib>=3.7.0
+
+# Numerical Computing
 numpy>=1.24.0
 
-# Communication
+# =============================================================================
+# COMMUNICATION & INTEGRATION
+# =============================================================================
+
+# WhatsApp Integration
 pywhatkit>=5.4
+
+# Translation Services
 googletrans>=4.0.0rc1
 
-# Utilities
+# =============================================================================
+# UTILITIES & TOOLS
+# =============================================================================
+
+# Internet Speed Testing
 speedtest-cli>=2.1.3
+
+# Mathematical Calculations
+wolframalpha>=5.0.0
+
+# Wikipedia Integration
 wikipedia>=1.4.0
+
+# Image Processing
 Pillow>=10.0.0
 
-# Optional - Install separately if needed
-# wolframalpha>=5.0.0
-# PyAudio>=0.2.11 
+# Environment Variables Management
+python-dotenv>=1.0.0
+
+# =============================================================================
+# OPTIONAL ENHANCEMENTS
+# =============================================================================
+
+# Advanced Audio Processing
+pydub>=0.25.1
+
+# Natural Language Processing
+nltk>=3.8.1
+
+# =============================================================================
+# INSTALLATION INSTRUCTIONS
+# =============================================================================
+
+# To install all modules:
+# pip install -r requirements.txt
+
+# If PyAudio installation fails on Windows:
+# pip install pipwin
+# pipwin install pyaudio
+
+# For development environment:
+# python -m venv jarvis_env
+# jarvis_env\Scripts\activate (Windows)
+# pip install -r requirements.txt

@@ -4,6 +4,148 @@ This directory contains additional features that extend JARVIS A.I.'s capabiliti
 
 ## 📁 Available Features
 
+### 🔊 Enhanced Voice Recognition
+
+**File**: `enhanced_voice_recognition.py`
+
+An advanced voice recognition system that improves JARVIS's ability to understand commands in various environments.
+
+#### 🎯 Features
+
+- **Noise Reduction**: Filters out background noise for better recognition
+- **Offline Mode**: Works without internet using Sphinx
+- **Online Fallback**: Uses Google's speech recognition when available
+- **Context Awareness**: Improves accuracy based on command history
+- **Dynamic Calibration**: Adapts to your voice and environment
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `enable noise reduction` | Activates background noise filtering |
+| `switch to offline mode` | Uses local speech processing |
+| `calibrate voice recognition` | Adjusts to current environment |
+
+### 🧠 Advanced AI Integration
+
+**File**: `advanced_ai_integration.py`
+
+Integrates more sophisticated AI capabilities for natural conversations and advanced processing.
+
+#### 🎯 Features
+
+- **Natural Conversations**: Engage in more human-like dialogue (requires LLM API key)
+- **Context Awareness**: Maintains conversation context
+- **Sentiment Analysis**: Detects emotion in text and speech
+- **Configurable Models**: Switch between different AI models
+- **Offline Fallback**: Works without internet connection
+- **API Integration**: Uses your LLM API key from `.env.local` file
+
+#### 🔧 Setup Instructions
+
+1. **LLM API Key**
+   ```
+   1. Obtain an API key from your preferred LLM provider (e.g., OpenAI)
+   2. Add your API key to the .env.local file in the project root
+   3. Format: LLM_API_KEY=your_actual_api_key_here
+   ```
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `have a conversation about [topic]` | Engages in natural dialogue |
+| `analyze sentiment in [text]` | Performs sentiment analysis |
+| `switch AI model to [model]` | Changes the active AI model |
+
+### 📧 Email Integration
+
+**File**: `email_integration.py`
+
+Allows JARVIS to check, read, and send emails through voice commands.
+
+#### 🎯 Features
+
+- **Email Checking**: Reads recent emails from your inbox
+- **Email Sending**: Composes and sends emails via voice
+- **Email Search**: Finds emails from specific senders
+- **Email Management**: Mark emails as read/unread
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `check my emails` | Reads recent emails from inbox |
+| `send email to [contact]` | Composes and sends a new email |
+| `read email from [sender]` | Reads emails from specific sender |
+| `mark email as read` | Marks emails as read |
+
+### 🔐 Voice Biometrics
+
+**File**: `voice_biometrics.py`
+
+Enables secure authentication using voice patterns instead of passwords.
+
+#### 🎯 Features
+
+- **Voice Enrollment**: Creates your unique voice profile
+- **Voice Authentication**: Verifies your identity by voice
+- **Multi-User Support**: Handles multiple user profiles
+- **Security Measures**: Prevents replay attacks
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `enroll my voice` | Starts voice profile creation |
+| `add new voice profile` | Alternative enrollment command |
+| `verify my voice` | Performs voice authentication |
+| `authenticate with voice` | Alternative authentication command |
+
+### 🏠 Smart Home Control
+
+**File**: `smart_home_control.py`
+
+Allows JARVIS to control smart home devices through voice commands.
+
+#### 🎯 Features
+
+- **Device Discovery**: Finds smart devices on your network
+- **Lighting Control**: Turn on/off and dim smart lights
+- **Climate Control**: Adjust thermostats and temperature
+- **Multi-Platform Support**: Works with major smart home systems
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `discover devices` | Scans for available smart devices |
+| `turn on [device]` | Activates specified device |
+| `turn off [device]` | Deactivates specified device |
+| `dim [device] to [level]` | Adjusts light brightness |
+| `set temperature to [value]` | Adjusts thermostat |
+
+### 💻 Cross-Platform Compatibility
+
+**File**: `cross_platform_compatibility.py`
+
+Enables JARVIS to run seamlessly across Windows, macOS, and Linux operating systems.
+
+#### 🎯 Features
+
+- **Multi-OS Support**: Works on Windows, macOS, and Linux
+- **Adaptive Paths**: Uses correct file paths for each OS
+- **Command Translation**: Converts between OS-specific commands
+- **Dependency Management**: Handles OS-specific dependencies
+
+#### 🎤 Voice Commands
+
+| Command | Description |
+|---------|-------------|
+| `check platform compatibility` | Verifies system compatibility |
+| `system information` | Displays OS and hardware details |
+| `shutdown system` | Works across all supported platforms |
+
 ### 🔗 GitHub Repository Manager
 
 **File**: `github_repo.py`
@@ -219,4 +361,4 @@ elif "your voice command" in query:
 
 ---
 
-*JARVIS Features - Extending the capabilities of your personal AI assistant* 🤖 
+*JARVIS Features - Extending the capabilities of your personal AI assistant* 🤖

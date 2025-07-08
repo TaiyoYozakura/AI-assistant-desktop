@@ -95,6 +95,7 @@
 | `close [application]` | Close applications |
 | `screenshot` | Capture screen screenshot |
 | `click my photo` | Open camera application |
+| `scan code` | Take screenshot and send to chosen AI for analysis |
 | `shutdown system` | Shutdown computer |
 
 ---
@@ -204,4 +205,4 @@ JARVIS uses these files to store data:
 
 ---
 
-*JARVIS A.I. - Your Personal Voice Assistant* 🤖 
+*JARVIS A.I. - Your Personal Voice Assistant* 🤖

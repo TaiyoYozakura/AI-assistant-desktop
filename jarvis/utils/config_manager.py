@@ -1,6 +1,59 @@
 import json
 import os
+import logging
 from pathlib import Path
+
+# Define default logging configuration
+DEFAULT_LOGGING_CONFIG = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'formatters': {
+        'standard': {
+            'format': '%(asctime)s [%(levelname)s] %(name)s: %(message)s'
+        },
+    },
+    'handlers': {
+        'default': {
+            'level': 'INFO',
+            'formatter': 'standard',
+            'class': 'logging.StreamHandler',
+        },
+        'file': {
+            'level': 'DEBUG',
+            'formatter': 'standard',
+            'class': 'logging.FileHandler',
+            'filename': 'jarvis.log',
+            'mode': 'a',
+        },
+    },
+    'loggers': {
+        '': {  # Root logger
+            'handlers': ['default', 'file'],
+            'level': 'INFO',
+            'propagate': True
+        },
+        'jarvis_main': {
+            'handlers': ['default', 'file'],
+            'level': 'INFO',
+            'propagate': False
+        },
+        'code_scanner_feature': {
+            'handlers': ['default', 'file'],
+            'level': 'INFO',
+            'propagate': False
+        },
+        'github_repo_feature': {
+            'handlers': ['default', 'file'],
+            'level': 'INFO',
+            'propagate': False
+        },
+        'voice_biometrics_feature': {
+            'handlers': ['default', 'file'],
+            'level': 'INFO',
+            'propagate': False
+        }
+    }
+}
 
 class ConfigManager:
     """Manages configuration loading and access throughout JARVIS"""
@@ -147,4 +200,4 @@ class ConfigManager:
         return self.get(f'features.{feature_name}_enabled', True)
 
 # Global config instance
-config = ConfigManager() 
+config = ConfigManager()

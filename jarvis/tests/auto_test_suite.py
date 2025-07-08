@@ -400,6 +400,77 @@ class JARVISTestSuite:
         except Exception as e:
             self.log_test("Alarm", "FAIL", f"Error: {str(e)}")
             return False
+
+    def test_code_scanner(self):
+        """Test code scanner functionality"""
+        print("\n🔍 Testing Code Scanner...")
+        
+        try:
+            from features.code_scanner import CodeScanner
+            
+            # Test class import
+            self.log_test("Code Scanner Import", "PASS", "Code scanner class imported successfully")
+            
+            # Test scanner initialization
+            scanner = CodeScanner()
+            
+            # Test screenshot directory
+            if os.path.exists(scanner.screenshot_dir):
+                self.log_test("Screenshot Directory", "PASS", "Screenshot directory exists")
+            else:
+                self.log_test("Screenshot Directory", "FAIL", "Screenshot directory not found")
+            
+            # Test API key loading
+            if scanner.api_key:
+                self.log_test("API Key", "PASS", "API key loaded successfully")
+            else:
+                self.log_test("API Key", "FAIL", "API key not found")
+            
+            # Test dependencies
+            try:
+                import pyautogui
+                self.log_test("PyAutoGUI", "PASS", "PyAutoGUI available for screenshots")
+            except ImportError:
+                self.log_test("PyAutoGUI", "FAIL", "PyAutoGUI not installed")
+                return False
+            
+            return True
+            
+        except Exception as e:
+            self.log_test("Code Scanner", "FAIL", f"Error: {str(e)}")
+            return False
+
+    def test_logger(self):
+        """Test logger functionality"""
+        print("\n📝 Testing Logger...")
+        
+        try:
+            from utils.logger import Logger
+            
+            # Test logger initialization
+            logger = Logger()
+            self.log_test("Logger Import", "PASS", "Logger class imported successfully")
+            
+            # Test log file creation
+            if os.path.exists(logger.log_file):
+                self.log_test("Log File", "PASS", "Log file exists")
+            else:
+                self.log_test("Log File", "FAIL", "Log file not found")
+                return False
+            
+            # Test logging functionality
+            try:
+                logger.log("Test log entry")
+                self.log_test("Logging", "PASS", "Successfully wrote to log file")
+            except Exception as e:
+                self.log_test("Logging", "FAIL", f"Failed to write to log file: {str(e)}")
+                return False
+            
+            return True
+            
+        except Exception as e:
+            self.log_test("Logger", "FAIL", f"Error: {str(e)}")
+            return False
     
     def test_file_operations(self):
         """Test file operations"""
@@ -452,7 +523,9 @@ class JARVISTestSuite:
             ("News Reader", self.test_news_reader),
             ("Game", self.test_game_functionality),
             ("Alarm", self.test_alarm_functionality),
-            ("File Operations", self.test_file_operations)
+            ("File Operations", self.test_file_operations),
+            ("Code Scanner", self.test_code_scanner),
+            ("Logger", self.test_logger)
         ]
         
         # Run tests
@@ -526,4 +599,4 @@ def main():
         sys.exit(1)
 
 if __name__ == "__main__":
-    main() 
+    main()

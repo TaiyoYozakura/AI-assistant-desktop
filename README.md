@@ -45,6 +45,12 @@ JARVIS-A.I/
     │
     ├── features/           # Extended features
     │   ├── github_repo.py  # GitHub repository management
+    │   ├── enhanced_voice_recognition.py # Improved voice recognition
+    │   ├── advanced_ai_integration.py # Advanced AI capabilities
+    │   ├── email_integration.py # Email management
+    │   ├── voice_biometrics.py # Voice-based authentication
+    │   ├── smart_home_control.py # Smart device control
+    │   ├── cross_platform_compatibility.py # Multi-OS support
     │   └── README.md       # Features documentation
     │
     ├── utils/              # Utilities and configuration
@@ -139,6 +145,31 @@ Edit `config.json`:
 - **"go to sleep"** - Deactivate JARVIS
 - **"finally sleep"** - Exit JARVIS
 
+### **Enhanced Voice Recognition**
+- **"enable noise reduction"** - Activate noise filtering
+- **"switch to offline mode"** - Use local speech processing
+- **"calibrate voice recognition"** - Adjust to environment
+
+### **Advanced AI**
+- **"have a conversation about [topic]"** - Natural dialogue
+- **"analyze sentiment in [text]"** - Emotion detection
+- **"switch AI model to [model]"** - Change AI model
+
+### **Voice Biometrics**
+- **"enroll my voice"** - Create voice profile
+- **"verify my voice"** - Authenticate by voice
+- **"add new voice profile"** - Add additional profile
+
+### **Email Integration**
+- **"check my emails"** - Read recent emails
+- **"send email to [contact]"** - Compose new email
+- **"read email from [sender]"** - Find specific emails
+
+### **Smart Home Control**
+- **"discover devices"** - Find smart devices
+- **"turn on/off [device]"** - Control smart devices
+- **"set temperature to [value]"** - Adjust thermostat
+
 ### **GitHub Integration**
 - **"create github repository [name]"** - Create new repository
 - **"create github repo [name]"** - Create new repository
@@ -149,6 +180,9 @@ Edit `config.json`:
 - **"close [application]"** - Close applications
 - **"volume up/down"** - Control system volume
 - **"screenshot"** - Capture screen
+- **"scan code"** - Take screenshot and send to chosen AI for analysis
+- **"check platform compatibility"** - Verify system compatibility
+- **"system information"** - Show OS details
 
 ### **Information & Search**
 - **"google [query]"** - Search Google
@@ -225,4 +259,4 @@ config.save_config()
 
 ---
 
-**Built with ❤️ using Python and modern AI technologies** 
+**Built with ❤️ using Python and modern AI technologies**

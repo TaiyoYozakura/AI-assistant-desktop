@@ -6,6 +6,8 @@ jarvis/config/config.json
 jarvis/config/github_token.txt
 jarvis/config/github_username.txt
 jarvis/config/password.txt
+.env
+.env.local
 
 # Python
 __pycache__/
@@ -68,4 +70,4 @@ tmp/
 
 # Test outputs
 test_outputs/
-*.test 
+*.test
